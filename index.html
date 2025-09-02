@@ -1,0 +1,303 @@
+<!DOCTYPE html>
+
+<html lang="en">
+
+<head>
+
+  <meta charset="UTF-8"/>
+
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+
+  <title>Student Portfolio</title>
+
+  <style>
+
+    body {
+
+      font-family: "Poppins", sans-serif;
+
+      margin: 0;
+
+      padding: 0;
+
+      background: #f8f9fc;
+
+      color: #333;
+
+    }
+
+    header {
+
+      background: linear-gradient(135deg, #6a11cb, #2575fc);
+
+      color: white;
+
+      text-align: center;
+
+      padding: 80px 20px;
+
+    }
+
+    header h1 span {
+
+      color: #ffe600;
+
+    }
+
+    header button {
+
+      padding: 12px 30px;
+
+      background: #ffe600;
+
+      color: #333;
+
+      border: none;
+
+      cursor: pointer;
+
+      border-radius: 30px;
+
+      font-weight: bold;
+
+      margin-top: 20px;
+
+      transition: 0.3s;
+
+    }
+
+    header button:hover {
+
+      background: #ffcc00;
+
+    }
+
+    .about {
+
+      text-align: center;
+
+      padding: 60px 20px;
+
+    }
+
+    .about img {
+
+      width: 170px;
+
+      height: 170px;
+
+      border-radius: 50%;
+
+      object-fit: cover;
+
+      border: 6px solid #2575fc;
+
+      box-shadow: 0 6px 15px rgba(0,0,0,0.2);
+
+    }
+
+    .about h2 {
+
+      margin-top: 20px;
+
+      color: #2575fc;
+
+    }
+
+    .projects {
+
+      display: grid;
+
+      grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+
+      gap: 25px;
+
+      padding: 50px 40px;
+
+    }
+
+    .projects div {
+
+      background: white;
+
+      padding: 25px;
+
+      border-radius: 12px;
+
+      box-shadow: 0 4px 12px rgba(0,0,0,0.1);
+
+      transition: transform 0.3s;
+
+      text-align: center;
+
+    }
+
+    .projects div:hover {
+
+      transform: translateY(-8px);
+
+    }
+
+    .projects h3 {
+
+      color: #6a11cb;
+
+      margin-bottom: 10px;
+
+    }
+
+    .contact {
+
+      text-align: center;
+
+      padding: 60px 20px;
+
+      background: #f0f4ff;
+
+    }
+
+    .contact h2 {
+
+      color: #6a11cb;
+
+    }
+
+    .contact input, .contact textarea {
+
+      width: 85%;
+
+      max-width: 450px;
+
+      margin: 12px auto;
+
+      padding: 14px;
+
+      display: block;
+
+      border: 1px solid #ccc;
+
+      border-radius: 8px;
+
+      outline: none;
+
+      font-size: 15px;
+
+    }
+
+    .contact input:focus, .contact textarea:focus {
+
+      border-color: #2575fc;
+
+      box-shadow: 0px 0px 6px rgba(37,117,252,0.4);
+
+    }
+
+    .contact button {
+
+      padding: 12px 28px;
+
+      background: #2575fc;
+
+      color: white;
+
+      border: none;
+
+      cursor: pointer;
+
+      border-radius: 25px;
+
+      font-size: 16px;
+
+      margin-top: 15px;
+
+      transition: 0.3s;
+
+    }
+
+    .contact button:hover {
+
+      background: #1a5edb;
+
+    }
+
+  </style>
+
+</head>
+
+<body>
+
+  <header>
+
+    <h1>Hello, I'm <span>MONISHA.S</span></h1>
+
+    <p>A passionate student growing her skills in web development! 👩‍💻✨</p>
+
+    <button>See My Projects</button>
+
+  </header>
+
+  <section class="about">
+
+    <h2>About Me</h2>
+
+    <!-- Female profile photo -->
+
+    <img src="https://randomuser.me/api/portraits/women/44.jpg" alt="Female profile image"/>
+
+    <p>I'm a creative learner who loves exploring modern web technologies and building cool projects with HTML, CSS, and JavaScript.</p>
+
+  </section>
+
+  <section class="projects">
+
+    <div>
+
+      <h3>Portfolio Website</h3>
+
+      <p>A stylish personal portfolio showcasing my projects.</p>
+
+    </div>
+
+    <div>
+
+      <h3>Quiz App</h3>
+
+      <p>An interactive JavaScript-based quiz application.</p>
+
+    </div>
+
+    <div>
+
+      <h3>Student Blog</h3>
+
+      <p>A responsive blog built with CSS Grid & Flexbox.</p>
+
+    </div>
+
+    <div>
+
+      <h3>Mini Game</h3>
+
+      <p>A fun browser-based mini-game using JS.</p>
+
+    </div>
+
+  </section>
+
+  <section class="contact">
+
+    <h2>Contact Me</h2>
+
+    <input type="text" placeholder="Your Name"/>
+
+    <input type="email" placeholder="Your Email"/>
+
+    <textarea rows="4" placeholder="Your Message"></textarea>
+
+    <button>Send Message</button>
+
+  </section>
+
+</body>
+
+</html>
